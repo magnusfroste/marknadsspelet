@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marknadsspelet – utbud och efterfrågan, monopol, skatter och spelteori</title>
+  <meta name="description" content="Utmaning i samhällsekonomi för åk 7–9: utbud och efterfrågan i en levande modell, prisbildning, konkurrens och monopol, skatter och bidrag, fångarnas dilemma och det ekonomiska kretsloppet.">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-04">
+  <meta name="theme-color" content="#353b85">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Top left is Kotten's (Skolappar's home button): the bar starts to the right of it (style.css, .bar) -->
+    <header class="bar">
+      <button class="back" id="back" type="button" hidden aria-label="Tillbaka till stationerna">‹ Stationer</button>
+      <span class="score" id="score" aria-live="polite">⭐ 0</span>
+      <button class="icon" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <section class="screen" id="home">
+      <h1>Marknadsspelet</h1>
+      <p class="lead">Varför kostar saker det de kostar? Utbud och efterfrågan, skatter, monopol och spelteori – för dig som vill mer än vanliga SO-uppgifter. Varje station börjar med en modell att utforska och klättrar från åk 7-nivå till <b>Kluring</b>.</p>
+      <div class="stations">
+        <button class="station" data-go="marknad" type="button"><span class="emoji" aria-hidden="true">✕</span><b>Marknaden</b><small>utbud, efterfrågan och jämviktspris</small><em class="reach" id="reach-marknad"></em><i id="star-marknad"></i></button>
+        <button class="station" data-go="skatt" type="button"><span class="emoji" aria-hidden="true">⇕</span><b>Skatten</b><small>skatter och bidrag – vem betalar?</small><em class="reach" id="reach-skatt"></em><i id="star-skatt"></i></button>
+        <button class="station" data-go="monopol" type="button"><span class="emoji" aria-hidden="true">◆</span><b>Monopolet</b><small>bästa priset, konkurrens och vinst</small><em class="reach" id="reach-monopol"></em><i id="star-monopol"></i></button>
+        <button class="station" data-go="dilemma" type="button"><span class="emoji" aria-hidden="true">⚖</span><b>Fångarnas dilemma</b><small>spelteori: samarbeta eller svika?</small><em class="reach" id="reach-dilemma"></em><i id="star-dilemma"></i></button>
+        <button class="station" data-go="kretslopp" type="button"><span class="emoji" aria-hidden="true">↻</span><b>Kretsloppet</b><small>hushåll, företag, banken och staten</small><em class="reach" id="reach-kretslopp"></em><i id="star-kretslopp"></i></button>
+        <button class="station" data-go="quiz" type="button"><span class="emoji" aria-hidden="true">★</span><b>Blandad utmaning</b><small>åtta problem från alla stationer</small><em class="reach" id="reach-quiz"></em><i id="star-quiz"></i></button>
+      </div>
+      <div class="row homefoot">
+        <button class="ghost" data-go="info" type="button">För läraren</button>
+        <p class="fine">Gratis, utan konto och utan reklam. Ingenting om dig lämnar enheten. Marknaderna och siffrorna i uppgifterna är påhittade exempel.</p>
+      </div>
+    </section>
+
+    <!-- The stations: app.js builds the inside of each (level, progress, the task and the model) -->
+    <section class="screen st" id="marknad" hidden data-title="Marknaden"></section>
+    <section class="screen st" id="skatt" hidden data-title="Skatten"></section>
+    <section class="screen st" id="monopol" hidden data-title="Monopolet"></section>
+    <section class="screen st" id="dilemma" hidden data-title="Fångarnas dilemma"></section>
+    <section class="screen st" id="kretslopp" hidden data-title="Kretsloppet"></section>
+    <section class="screen st nomodel" id="quiz" hidden data-title="Blandad utmaning"></section>
+
+    <section class="screen" id="info" hidden>
+      <h2>För läraren</h2>
+      <div class="card infocard">
+        <p><b>Marknadsspelet</b> är för elever i åk 7–9 som tycker att de vanliga uppgifterna i samhällsekonomi är för lätta. Varje station har en levande modell att utforska först (eleven förutsäger innan modellen visar svaret) och sedan sex uppgifter som klättrar från Nivå 1 (åk 7) via Nivå 2 (åk 8) och Nivå 3 (åk 9) till <b>Kluring</b> (en försmak av gymnasiets samhällsekonomi). Två missar ger en lättare uppgift, ledtrådar finns i tre steg, och den som klarar sig utan ledtrådar får en extra stjärna. Utmaningarna i modellerna har ofta mer än en lösning.</p>
+        <h3>Det här tränar appen (Lgr22)</h3>
+        <ul class="lgr">
+          <li><b>SH.7-9.2.1</b> Hur hushållens, företagens, bankernas och det offentligas ekonomi hänger samman. Orsaker till förändringar i samhällsekonomin och vilka effekter de kan få. <span>– prisbildning, skatter och bidrag, monopol och konkurrens, kretsloppet och multiplikatorn.</span></li>
+          <li><b>SH.7-9.6.1</b> Lokala, nationella och globala samhällsfrågor och olika perspektiv på dessa. <span>– vem bär en skatt, maxpris, samarbete eller konkurrens; diskussionsfrågor efter varje station.</span></li>
+          <li><b>MA.7-9.5.4</b> Räta linjens ekvation och förändringstakt. Användning av räta linjens ekvation för att beskriva samband. <span>– utbud och efterfrågan som räta linjer; jämvikten som en skärningspunkt.</span></li>
+          <li><b>MA.7-9.6.3</b> Enkla matematiska modeller och hur de kan användas i olika situationer. <span>– vinstkurvan, spelteorins vinsttabell och kretsloppets rundor som modeller, och deras förenklingar.</span></li>
+        </ul>
+        <h3>Så kan du använda den i en lektion</h3>
+        <ol>
+          <li>Visa Marknaden på tavlan, tryck »Värmebölja« och låt klassen förutsäga pris och antal innan ni tittar.</li>
+          <li>Eleverna arbetar i par med en station i 10–15 minuter; den som når Kluring förklarar sin lösning för en annan grupp.</li>
+          <li>Spela Fångarnas dilemma i helklass mot Härmaren och avsluta med stationens diskussionsfråga.</li>
+        </ol>
+        <h3>Förenklingar i modellerna</h3>
+        <p>Utbud och efterfrågan är räta linjer. Skatten är en fast summa per styck som säljarna betalar in. Monopolet har en fast kostnad per resenär och en fast kostnad per dag. Kretsloppet är en enkel multiplikatormodell: ingen import, sparandet lånas inte ut igen under rundorna, och priserna står still. Vinsttabellen i spelteorin är den klassiska (5, 3, 1, 0). Alla marknader och siffror är påhittade.</p>
+        <p class="fine">Inget konto, ingen reklam. Stjärnor, nivåer och ljudval sparas bara på enheten.</p>
+      </div>
+    </section>
+  </main>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+  <script src="models.js"></script>
+  <script src="tasks.js"></script>
+</body>
+</html>

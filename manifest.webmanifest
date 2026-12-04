@@ -1,0 +1,1 @@
+{"name": "Marknadsspelet", "short_name": "Marknadsspelet", "start_url": "./", "display": "standalone", "background_color": "#f3f2ee", "theme_color": "#353b85", "lang": "sv", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
